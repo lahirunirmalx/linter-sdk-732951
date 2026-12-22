@@ -1,2 +1,3 @@
 # linter-sdk-732951
-Experimental tooling
+
+Quick prototype for an idea.
